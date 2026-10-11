@@ -1,0 +1,43 @@
+# Build and test outputs
+/bin/
+/build/
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+coverage.*
+*.coverprofile
+*.prof
+*.pprof
+profile.cov
+
+# Portable development tools, workspaces, and caches
+/.tools/
+/.worktrees/
+/docs/
+/.dget-cache/
+tmp_*/
+*.part
+*-img.tar.gz
+go.work
+go.work.sum
+
+# Secrets and local configuration
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Logs, editors, and operating systems
+*.log
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*~
